@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="/lib/p5.js"></script>
+    <script src="/lib/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <div id="connection-screen">
+      <div class="connection-panel">
+        <h1>Autitos Racing</h1>
+
+        <label for="player-name">Nombre del jugador</label>
+        <input
+          type="text"
+          id="player-name"
+          maxlength="18"
+          placeholder="Ingresá tu nombre"
+          autocomplete="off"
+        />
+
+        <button id="connect-button">Jugar</button>
+      </div>
+    </div>
+    <main></main>
+    <script src="sketch.js"></script>
+  </body>
+</html>
+
